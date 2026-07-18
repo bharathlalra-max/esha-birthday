@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Esha ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&family=Cormorant+Garamond:wght@400;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="petals"></div>
+
+<!-- ========================= -->
+<!-- LOCK SCREEN -->
+<!-- ========================= -->
+
+<section id="lockScreen">
+
+<div class="lockBox">
+
+<h1>I made something for you 🌸</h1>
+
+<p>Enter the secret code</p>
+
+<div id="display">____</div>
+
+<div class="dialpad">
+
+<button onclick="press(1)">1</button>
+<button onclick="press(2)">2</button>
+<button onclick="press(3)">3</button>
+
+<button onclick="press(4)">4</button>
+<button onclick="press(5)">5</button>
+<button onclick="press(6)">6</button>
+
+<button onclick="press(7)">7</button>
+<button onclick="press(8)">8</button>
+<button onclick="press(9)">9</button>
+
+<button onclick="clearCode()">⌫</button>
+<button onclick="press(0)">0</button>
+<button onclick="unlock()">❤️</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- STORY -->
+<!-- ========================= -->
+
+<main id="story">
+
+<!-- HERO -->
+
+<section class="hero reveal">
+
+<img src="assets/flowers/lily.png" class="flower">
+
+<h1>
+
+Happy Birthday,<br>
+Esha ❤️
+
+</h1>
+
+<p>
+
+Because some flowers are beautiful...
+
+and some people are too.
+
+</p>
+
+</section>
+
+<!-- ROSES -->
+
+<section class="rose reveal">
+
+<img src="assets/flowers/roses.png" class="flower">
+
+<h2>
+
+Beautiful.<br>
+Kind.<br>
+One of a kind.
+
+</h2>
+
+<p>
+
+Some people make ordinary days feel special.
+
+</p>
+
+</section>
+
+<!-- ========================= -->
+<!-- MEMORIES -->
+<!-- ========================= -->
+
+<section class="memory reveal">
+
+<h1>Little Memories 📸</h1>
+
+<div class="memory-card">
+
+<img src="assets/photos/esha1.jpg">
+
+<p>The smile that deserved to be remembered.</p>
+
+</div>
+
+<div class="memory-card">
+
+<img src="assets/photos/esha2.jpg">
+
+<p>Still one of my favourite pictures.</p>
+
+</div>
+
+<div class="memory-card">
+
+<img src="assets/photos/esha3.jpg">
+
+<p>Couldn't leave this one out.</p>
+
+</div>
+
+<div class="memory-card">
+
+<video controls>
+
+<source src="assets/video/memory.mp4" type="video/mp4">
+
+</video>
+
+<p>A little memory worth replaying.</p>
+
+</div>
+
+<div class="memory-card">
+
+<img src="assets/photos/esha4.jpg">
+
+<p>Some moments deserve to stay forever.</p>
+
+</div>
+
+<div class="memory-card">
+<img src="assets/photos/esha5.jpg">
+
+<p>
+Saving one of the best for the end. 🌸
+</p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- LETTER -->
+<!-- ========================= -->
+
+<section class="letter reveal">
+
+<h1>For You 💌</h1>
+
+<div class="envelope" onclick="openLetter()">
+
+<div class="flap"></div>
+
+<div class="body">
+
+💌
+
+</div>
+
+</div>
+
+<div id="letterPaper" class="paper hiddenLetter">
+
+<p id="letterText"></p>
+
+</div>
+
+</section>
+
+<!-- ========================= -->
+<!-- GOOFY SECTION -->
+<!-- ========================= -->
+
+<section class="goofy reveal">
+
+<h1>One Last Thing 😂</h1>
+
+<div class="gallery">
+
+<img src="assets/goofy/goofy1.jpg">
+
+<img src="assets/goofy/goofy2.jpg">
+
+</div>
+
+<p>
+
+I couldn't end this without these 😭❤️
+
+</p>
+
+</section>
+
+<!-- ========================= -->
+<!-- END -->
+<!-- ========================= -->
+
+<section class="end reveal">
+
+<img src="assets/flowers/lily.png" class="flower">
+
+<h1>Happy Birthday, Esha ❤️</h1>
+
+<p class="endQuote">
+
+Thank you for scrolling all the way here.
+
+</p>
+
+<p class="endText">
+
+I just wanted to make something that could make you smile today.
+
+I hope this little surprise did.
+
+</p>
+
+<h2>
+
+— Bharath 🌸
+
+<p class="footerNote">
+
+Made especially for your birthday • 2026
+
+</p>
+
+</h2>
+
+</section>
+
+</main>
+
+<audio id="bgMusic" loop>
+    <source src="assets/music/song.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
